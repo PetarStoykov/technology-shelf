@@ -24,7 +24,7 @@ This repository serves as a personal knowledge base where I store links, notes, 
 > A local, extensible, open source AI agent that automates engineering tasks
 
 **🔨 Key Features:**
-- 🟢 Supports MCP-UI (as a client)
+- 🟢 Supports [MCP-UI](#🎨-mcp-ui) (as a client)
 
 
 ## MCP (Model Context Protocol)
