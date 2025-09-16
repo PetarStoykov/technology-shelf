@@ -4,10 +4,28 @@ This repository serves as a personal knowledge base where I store links, notes, 
 
 ## 📋 Table of Contents
 
+- [AI](#ai)
 - [MCP (Model Context Protocol)](#mcp-model-context-protocol)
 - [Other](#other)
 
 ---
+
+## AI
+
+### [🤖 Cline](https://cline.bot/)
+> VS Code extension. Copilot / Cursor competitor.
+
+**🔨 Key Features:**
+- 🟢 Integrates with **SAP AI Core**
+- 🟡 Supports **MCP Servers**\
+<sup>⚠️ Currently limited to tools and resources</sup>
+
+### [🪿 Goose](https://github.com/block/goose)
+> A local, extensible, open source AI agent that automates engineering tasks
+
+**🔨 Key Features:**
+- 🟢 Supports MCP-UI (as a client)
+
 
 ## MCP (Model Context Protocol)
 
