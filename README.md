@@ -35,6 +35,12 @@ This repository serves as a personal knowledge base where I store links, notes, 
 ### [🛠️ MCP Jam](https://github.com/MCPJam/inspector)
 >Testing, debugging MCP servers. Fully compliant to the MCP specs.
 
+### [🧐 MCP Inspector](https://github.com/modelcontextprotocol/inspector)
+> Easily test, debug MCP Tools, Prompts, Resources etc.
+
+### [🖼️ UI Inspector](https://github.com/idosal/ui-inspector)
+> Fork of MCP Inspector. Compatible with MCP-UI.
+
 ## Other
 
 ### [Jekyll](https://jekyllrb.com/)
