@@ -26,8 +26,13 @@ This repository serves as a personal knowledge base where I store links, notes, 
 **🔨 Key Features:**
 - 🟢 Supports [MCP-UI](https://mcpui.dev/) (as a client)
 
+### [🦁 Claude Code](https://claude.com/product/claude-code)
+
+---
 
 ## MCP (Model Context Protocol)
+
+### [📋 List of cool MCP Servers](./mcp-servers.md)
 
 ### [🎨 MCP-UI](https://mcpui.dev/)
 >Build rich, dynamic user interfaces for your MCP applications with SDKs that bring UI to AI interactions.
@@ -40,6 +45,11 @@ This repository serves as a personal knowledge base where I store links, notes, 
 
 ### [🖼️ UI Inspector](https://github.com/idosal/ui-inspector)
 > Fork of MCP Inspector. Compatible with MCP-UI.
+
+### [FastMCP](https://github.com/punkpeye/fastmcp)
+> Framework for easily building up MCP servers in TypeScript.
+
+---
 
 ## Other
 
