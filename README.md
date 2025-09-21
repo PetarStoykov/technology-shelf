@@ -27,6 +27,8 @@ This repository serves as a personal knowledge base where I store links, notes, 
 - 🟢 Supports [MCP-UI](https://mcpui.dev/) (as a client)
 
 ### [🦁 Claude Code](https://claude.com/product/claude-code)
+> Very good agent for vibe-coding. Works with VS Code / JetBrains
+If you get Claude Pro Plan you get Claude Code as well.
 
 ---
 
