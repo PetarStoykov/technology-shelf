@@ -1,0 +1,22 @@
+title: Technology Shelf
+description: Personal knowledge base of technologies, tools and skills.
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+
+color_scheme: dark
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+aux_links:
+  "GitHub":
+    - "https://github.com/PetarStoykov/technology-shelf"
+
+exclude:
+  - README.md
+  - LICENSE
+  - _templates
+  - Gemfile
+  - Gemfile.lock

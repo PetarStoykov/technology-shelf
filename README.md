@@ -1,59 +1,25 @@
-# 🛠️ Technology Shelf
+# Technology Shelf
 
-This repository serves as a personal knowledge base where I store links, notes, and thoughts about different technologies, frameworks, libraries, and tools that I encounter, hear about.
+Personal knowledge base of technologies, tools and skills, published with GitHub Pages
+(Just the Docs theme): https://petarstoykov.github.io/technology-shelf/
 
-## 📋 Table of Contents
+## Adding a page
 
-- [AI](#ai)
-- [MCP (Model Context Protocol)](#mcp-model-context-protocol)
-- [Other](#other)
+1. Create `<category>/<topic>.md` with front-matter:
+   ```yaml
+   ---
+   title: Topic
+   parent: Category
+   ---
+   ```
+2. Each category folder has an `index.md` with `has_children: true`.
+3. Use `_templates/entry.md` as a starting point for entries.
 
----
+Old content is in [`archive/`](./archive/).
 
-## AI
+## Preview locally
 
-### [🤖 Cline](https://cline.bot/)
-> VS Code extension. Copilot / Cursor competitor.
-
-**🔨 Key Features:**
-- 🟢 Integrates with **SAP AI Core**
-- 🟡 Supports **MCP Servers**\
-<sup>⚠️ Currently limited to tools and resources</sup>
-
-### [🪿 Goose](https://github.com/block/goose)
-> A local, extensible, open source AI agent that automates engineering tasks
-
-**🔨 Key Features:**
-- 🟢 Supports [MCP-UI](https://mcpui.dev/) (as a client)
-
-### [🦁 Claude Code](https://claude.com/product/claude-code)
-> Very good agent for vibe-coding. Works with VS Code / JetBrains
-If you get Claude Pro Plan you get Claude Code as well.
-
----
-
-## MCP (Model Context Protocol)
-
-### [📋 List of cool MCP Servers](./mcp-servers.md)
-
-### [🎨 MCP-UI](https://mcpui.dev/)
->Build rich, dynamic user interfaces for your MCP applications with SDKs that bring UI to AI interactions.
-
-### [🛠️ MCP Jam](https://github.com/MCPJam/inspector)
->Testing, debugging MCP servers. Fully compliant to the MCP specs.
-
-### [🧐 MCP Inspector](https://github.com/modelcontextprotocol/inspector)
-> Easily test, debug MCP Tools, Prompts, Resources etc.
-
-### [🖼️ UI Inspector](https://github.com/idosal/ui-inspector)
-> Fork of MCP Inspector. Compatible with MCP-UI.
-
-### [FastMCP](https://github.com/punkpeye/fastmcp)
-> Framework for easily building up MCP servers in TypeScript.
-
----
-
-## Other
-
-### [Jekyll](https://jekyllrb.com/)
->Can be used for static websites and blogs. Github Pages for example.
+```bash
+gem install bundler jekyll jekyll-remote-theme just-the-docs
+jekyll serve
+```

@@ -1,3 +1,9 @@
+---
+title: Old MCP Servers
+parent: Archive
+nav_order: 2
+---
+
 # Cool MCP Servers
 
 ## [Perplexity MCP](https://github.com/jsonallen/perplexity-mcp)
