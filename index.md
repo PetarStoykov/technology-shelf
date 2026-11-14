@@ -8,4 +8,7 @@ permalink: /
 
 A personal knowledge base of technologies, tools and skills I research and use.
 
-New content goes here. Older notes live in the [Archive](./archive/).
+- [AI Tools]({% link ai/index.md %}): agent skills and MCP servers
+- [Design]({% link design/index.md %}): inspiration and design systems
+
+Older notes live in the [Archive]({% link archive/index.md %}).

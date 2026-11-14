@@ -20,3 +20,14 @@ exclude:
   - _templates
   - Gemfile
   - Gemfile.lock
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+callouts:
+  note:
+    title: Note
+    color: blue
