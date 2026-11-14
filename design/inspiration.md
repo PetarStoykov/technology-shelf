@@ -26,5 +26,5 @@ nav_order: 1
 - Each style has colors, typography, spacing, components and a downloadable `DESIGN.md`
 - Examples include Apple, Vercel, Linear, Figma and Raycast
 
-> Give a `DESIGN.md` to Claude Code or Cursor to build in that style. See [Agent Skills]({% link ai/agent-skills.md %}).
+> Give a `DESIGN.md` to Claude Code or Cursor to build in that style. See [Agent Skills]({{ "/ai/agent-skills.html" | relative_url }}).
 {: .note }

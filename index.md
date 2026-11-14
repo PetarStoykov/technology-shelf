@@ -8,7 +8,7 @@ permalink: /
 
 A personal knowledge base of technologies, tools and skills I research and use.
 
-- [AI Tools]({% link ai/index.md %}): agent skills and MCP servers
-- [Design]({% link design/index.md %}): inspiration and design systems
+- [AI Tools]({{ "/ai/" | relative_url }}): agent skills and MCP servers
+- [Design]({{ "/design/" | relative_url }}): inspiration and design systems
 
-Older notes live in the [Archive]({% link archive/index.md %}).
+Older notes live in the [Archive]({{ "/archive/" | relative_url }}).

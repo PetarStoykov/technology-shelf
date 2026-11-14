@@ -30,4 +30,4 @@ Skills are self-contained bundles of instructions, references and scripts that a
 
 ## Related
 
-- [Refero Styles]({% link design/inspiration.md %}#design-systems): downloadable `DESIGN.md` files to give an agent.
+- [Refero Styles]({{ "/design/inspiration.html#design-systems" | relative_url }}): downloadable `DESIGN.md` files to give an agent.
