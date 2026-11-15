@@ -28,6 +28,13 @@ Skills are self-contained bundles of instructions, references and scripts that a
 - Runs a loop: build, take stills, fresh-context critics, fixes, repeat until it matches the references
 - Invoked as `/cook` in Claude Code
 
+### [Archify](https://github.com/tt-a1i/archify)
+> Turns an idea, question or codebase into an interactive, shareable HTML diagram.
+
+- Covers architecture, workflow, sequence, data-flow, state, ERD, class, timeline and more, with dark/light themes and image/SVG/WebM export
+- Can inspect a repository to build code-backed diagrams, or one-page explainers
+- Apache-2.0; works with Claude Code, Codex, Cursor and OpenCode
+
 ## Related
 
 - [Refero Styles]({{ "/design/inspiration.html#design-systems" | relative_url }}): downloadable `DESIGN.md` files to give an agent.
