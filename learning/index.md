@@ -7,4 +7,4 @@ permalink: /learning/
 
 # Learning
 
-Platforms and resources for learning and practising programming and machine learning.
+Platforms and resources for learning.
