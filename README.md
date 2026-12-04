@@ -14,6 +14,7 @@ Personal knowledge base of technologies, tools and skills, published with GitHub
    ```
 2. Each category folder has an `index.md` with `has_children: true`.
 3. Use `_templates/entry.md` as a starting point for entries.
+4. Learning entries carry a status label under their heading: `In progress` or `Completed`.
 
 Old content is in [`archive/`](./archive/).
 

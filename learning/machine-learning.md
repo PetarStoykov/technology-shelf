@@ -12,6 +12,9 @@ Courses and resources for learning machine learning, from the fundamentals up.
 ## Courses
 
 ### [Google Machine Learning Crash Course](https://developers.google.com/machine-learning/crash-course)
+In progress
+{: .label .label-yellow }
+
 > Google's free, self-paced introduction to machine learning, with videos, interactive visualisations and hands-on exercises.
 
 - Modules cover ML models (linear and logistic regression, classification), working with data, neural networks, embeddings and LLMs, and real-world ML (production systems, AutoML, fairness)
