@@ -14,6 +14,14 @@ Skills are self-contained bundles of instructions, references and scripts that a
 ### [GitHub topic: agent-skills](https://github.com/topics/agent-skills)
 > Browse thousands of public repositories tagged `agent-skills`, sorted by stars.
 
+## My skills
+
+### [Simply Skills](https://github.com/PetarStoykov/simply-skills)
+> My personal Claude Code skills, shipped as one plugin that is also its own marketplace.
+
+- Install: `/plugin marketplace add PetarStoykov/simply-skills`, then `/plugin install simply-skills@simply-skills`
+- Skills: `reviewer` (code review)
+
 ## Skills
 
 ### [Swift Agent Skills](https://github.com/twostraws/swift-agent-skills#app-store-skills)
